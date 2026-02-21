@@ -18,17 +18,17 @@ spring:
     baseline-on-migrate: true
     location: classpath:db/migration
 
-  mail:
-    host: localhost
-    port: 1025
-    username:
-    password:
-    properties:
-      mail:
-        smtp:
-          auth: false
-          starttls:
-            enable: false
+#  mail:
+#    host: localhost
+#    port: 1025
+#    username:
+#    password:
+#    properties:
+#      mail:
+#        smtp:
+#          auth: false
+#          starttls:
+#            enable: false
 
 logging:
   level:
