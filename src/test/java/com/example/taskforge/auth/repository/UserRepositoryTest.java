@@ -1,6 +1,7 @@
 package com.example.taskforge.auth.repository;
 
 
+import com.example.taskforge.BaseIntegrationTest;
 import com.example.taskforge.auth.entity.User;
 import com.example.taskforge.auth.entity.UserRole;
 import jakarta.transaction.Transactional;
@@ -20,7 +21,7 @@ import static org.assertj.core.api.Assertions.*;
 @SpringBootTest
 @ActiveProfiles("test")
 @Transactional
-public class UserRepositoryTest {
+public class UserRepositoryTest extends BaseIntegrationTest {
 
     @Autowired
     private UserRepository userRepository;
